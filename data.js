@@ -2184,7 +2184,6 @@ const data_prices =
 {
  "header":["DateTime", "BZ", "BZ_CL_Spread", "BZ_CL_Spread_Rel", "CL", "CL/GC", "GC"],
  "data":[
-["2006-12-05", null, null, null, 62.43, 2.7555025, 642.3],
 ["2006-12-06", null, null, null, 62.19, 2.7962813, 630.5],
 ["2006-12-07", null, null, null, 62.49, 2.8035452, 631.9],
 ["2006-12-08", null, null, null, 62.03, 2.808688, 626.1],
